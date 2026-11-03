@@ -5,22 +5,17 @@ currently studying data science + industrial engineering & operations research @
 
 ### 🔬 what i'm working on
 
-- **BART traction-power data** — analyzing substation SCADA data with the Berkeley Data Discovery program; building a reproducible Python/Jupyter pipeline to assess data quality, missingness, synchronized measurements, and power patterns.
+- **Train-control & traction-power data** — working with Bay Area Rapid Transit (BART) through the Berkeley Data Discovery program on two projects: investigating the root causes of false occupancy delays (before/after a schedule change and a track repair), and analyzing substation SCADA data to tell real power anomalies apart from data-quality issues. building reproducible Python/Jupyter workflows for both.
 
-- **EEG classification** — benchmarking three Riemannian geometries (Log-Euclidean,
-  Bures-Wasserstein, Affine-Invariant) for motor imagery BCI tasks; Log-Euclidean
-  hit 73.8% accuracy on a 4-class problem (25% chance baseline)
-  *(nsf-rtg @ tuskegee university & auburn university)*.
+- **Bio 1B student performance analysis** — analyzing student survey and grade data to study how prior AP/IB biology experience and AI tool use relate to course performance, using regression, ANOVA, and effect sizes. also built an interactive dashboard to share results with faculty.
+  *(department of integrative bio @ uc berkeley)*
 
-- **Bio 1B student performance analysis** — analyzing student survey data to study how prior AP/IB biology experience relates to course performance, using regression, ANOVA, effect sizes, and visualization.
-  *(department of integrative bio @ uc berkeley)*.
-  
 ### 🛠️ tools i work with
 **languages:** `python` `sql` `r` `java` `javascript` `html/css`
 
 **data & ml:** `pandas` `numpy` `scikit-learn` `matplotlib` `plotly`
 
-**stats & modeling:** `panelOLS` `statsmodels` `scipy`
+**stats & modeling:** `PanelOLS` `statsmodels` `scipy`
 
 ### let's connect!
 [linkedin](https://www.linkedin.com/in/katy-yang) · yiyang4@berkeley.edu
